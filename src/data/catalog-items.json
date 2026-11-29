@@ -5752,7 +5752,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Shadow Daggers are an Uncommon good quality dual dagger obtained by killing The Crone in the Nimbus Sea. {| class=\"fandom-table\" !Attack Names !Attack Description !Att",
+    "description": "Overview The Shadow Daggers are an Uncommon good quality dual dagger obtained by killing The Crone in the Nimbus Sea. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Name !Stat Re",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Shadow Daggers",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Shadow_Daggers",
@@ -6292,7 +6292,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Poison Tooth Dagger is a Rare good quality dagger obtained by killing a Poison Jaws. __NOTOC__ Weapon skills Applied effect: Poisoned. This weapon's attacks inflict th",
+    "description": "Overview The Poison Tooth Dagger is a Rare good quality dagger obtained by killing a Poison Jaws. __NOTOC__ Weapon Skills Applied effect: Poisoned. This weapon's attacks inflict th",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Poison Tooth Dagger",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Poison_Tooth_Dagger",
@@ -6304,11 +6304,7 @@
         "Category:Light Bladed Weapons"
       ]
     },
-    "unfinished": true,
-    "unfinishedReason": "Detected in wiki text: “Placeholder”.",
-    "unfinishedReasons": [
-      "Detected in wiki text: “Placeholder”."
-    ],
+    "unfinished": false,
     "communityReferences": [],
     "previewPlaceholder": true
   },
@@ -6318,7 +6314,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview Sanguine is a Unique Weapon obtainable from Architect Merlot, the Waltz of Death located at Whitesummit. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Attack Names !Att",
+    "description": "Overview Sanguine is a Unique Weapon obtainable from Architect Merlot, the Waltz of Death located at Whitesummit. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Name !Stat Requir",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Sanguine",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Sanguine",
@@ -6340,7 +6336,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Old Dagger is a Common poor quality dagger that can be found in chests or as a fishing drop. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Attack !Description !Keyb",
+    "description": "Overview The Old Dagger is a Common poor quality dagger that can be found in chests or as a fishing drop. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Name !Stat Requirement !D",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Old Dagger",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Old_Dagger",
@@ -6362,7 +6358,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Dagger is a Common average quality dagger that can be found in chests or as a fishing drop. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Attack !Description !Keybi",
+    "description": "Overview The Dagger is a Common average quality dagger that can be found in chests or as a fishing drop. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Name !Stat Requirement !De",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Dagger",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Dagger",
@@ -6374,7 +6370,11 @@
         "Category:Light Bladed Weapons"
       ]
     },
-    "unfinished": false,
+    "unfinished": true,
+    "unfinishedReason": "Detected in wiki text: “Placeholder”.",
+    "unfinishedReasons": [
+      "Detected in wiki text: “Placeholder”."
+    ],
     "communityReferences": [],
     "previewPlaceholder": true
   },
@@ -6384,7 +6384,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Scald Tooth Dagger is a rare dagger dropped by Atlanteans. Attacks inflict the status effect. Weapon Skills {| class=\"fandom-table\" !Attack Name !Attack Description !A",
+    "description": "Overview The Scald Tooth Dagger is a rare dagger dropped by Atlanteans. Attacks inflict the status effect. Weapon Skills {| class=\"fandom-table\" !Name !Stat Requirement !Descriptio",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Scald Tooth Dagger",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Scald_Tooth_Dagger",
@@ -6406,7 +6406,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Knight's Dagger is an Uncommon good quality dagger that can be found in chests or as a fishing drop. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Attack !Descripti",
+    "description": "Overview The Knight's Dagger is an Uncommon good quality dagger that can be found in chests or as a fishing drop. __NOTOC__ Weapon Skills {| class=\"fandom-table\" !Name !Stat Requir",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Knight's Dagger",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Knight%27s_Dagger",
@@ -6428,7 +6428,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Nocturne is a rare good quality dagger that can be found from The One Beyond Reach. Weapon Skills {| class=\"fandom-table\" !Attack Name !Attack Description !Attack Type",
+    "description": "Overview The Nocturne is a rare good quality dagger that can be found from The One Beyond Reach. Weapon Skills {| class=\"fandom-table\" !Name !Stat Requirement !Description !Functio",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Nocturne",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Nocturne",
@@ -6450,7 +6450,7 @@
     "slot": "Weapon",
     "category": "Weapon",
     "rarity": "Wiki entry",
-    "description": "Overview The Dragonbone Dagger is a Light Bladed Weapon dropped by Young Dragons. Weapon Skills {| class=\"fandom-table\" |+ !Attack Name !Attack Description !Attack Type !Keybind !S",
+    "description": "Overview The Dragonbone Dagger is a Light Bladed Weapon dropped by Young Dragons. Weapon Skills {| class=\"fandom-table\" !Name !Stat Requirement !Description !Function !Showcase |- ",
     "source": "wiki",
     "sourceTitle": "Arcane Odyssey Wiki: Dragonbone Dagger",
     "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Dragonbone_Dagger",
