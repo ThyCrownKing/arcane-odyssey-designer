@@ -4998,6 +4998,24 @@
     "color": "#668d7e"
   },
   {
+    "id": "22532",
+    "name": "Cursebane",
+    "slot": "Weapon",
+    "rarity": "Wiki entry",
+    "description": "#REDIRECT Devourer",
+    "wikiText": "#REDIRECT [[Devourer]]\n[[Category:Story weapons]]",
+    "sourceTitle": "Arcane Odyssey Wiki: Cursebane",
+    "sourceUrl": "https://roblox-arcane-odyssey.fandom.com/wiki/Cursebane",
+    "pageMetadata": {
+      "pageId": 22532,
+      "namespace": 0,
+      "categories": [
+        "Category:Story weapons"
+      ]
+    },
+    "color": "#668d7e"
+  },
+  {
     "id": "16124",
     "name": "Greatbow",
     "slot": "Weapon",
